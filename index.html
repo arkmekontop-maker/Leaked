@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#111310">
+  <meta name="description" content="STREET NOTES — kleine Geschichten aus der Stadt.">
+  <title>STREET NOTES — City stories</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Street Notes Startseite"><span class="brand-mark">S<span>.</span></span><span>STREET<br>NOTES</span></a>
+    <nav><a href="#story">STORY</a><a href="#gallery">GALERIE</a><a href="#about">ÜBER</a></nav>
+    <a class="top-cta" href="#gallery">ENTDECKEN <span>↗</span></a>
+  </header>
+  <main id="home">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="live-dot"></span> FIELD NOTES / 01 — KÖLN</p>
+        <h1>Die Stadt.<br><em>Der Moment.</em></h1>
+        <p class="intro">Keine große Inszenierung. Nur echte Wege, vertraute Ecken und die kleinen Augenblicke dazwischen.</p>
+        <a class="round-link" href="#story"><span>STORY<br>ANSEHEN</span><b>↓</b></a>
+      </div>
+      <div class="hero-visual">
+        <div class="photo-frame">
+          <img src="assets/street-moment-01.jpg" alt="Zwei Freunde mit Rucksäcken gehen durch eine Kölner Straße">
+          <span class="photo-index">FIG. 01 / ON THE WAY</span>
+        </div>
+        <div class="side-note">EIN TAG<br>UNTERWEGS<br><span>50° 56′ N / 6° 57′ E</span></div>
+        <div class="vertical-label">ORDINARY DAYS, UNORDINARY DETAILS</div>
+      </div>
+      <div class="hero-bottom"><span>SCROLL TO EXPLORE</span><span>WINTER / CITY LIFE</span><span>01 — 02</span></div>
+    </section>
+    <section class="story section-pad" id="story">
+      <div class="section-kicker"><span>01</span><span>THE EVERYDAY</span></div>
+      <div class="story-grid">
+        <h2>Unterwegs<br>sein ist auch<br><em>ein Ziel.</em></h2>
+        <div class="story-text">
+          <p class="big-copy">Manchmal passiert nichts Besonderes. Und genau das macht den Moment besonders.</p>
+          <p>Ein Weg durch die Stadt, ein kurzer Stopp vor einem Schaufenster, Gespräche, die nebenbei entstehen. STREET NOTES sammelt diese unaufgeregten Szenen — direkt aus dem Alltag, ohne Filter im Kopf.</p>
+          <span class="handwritten">keep moving ↗</span>
+        </div>
+      </div>
+    </section>
+    <section class="gallery section-pad" id="gallery">
+      <div class="gallery-heading">
+        <div><div class="section-kicker"><span>02</span><span>VISUAL DIARY</span></div><h2>Momente in<br><em>Bewegung.</em></h2></div>
+        <p>Zwei Perspektiven.<br>Ein gemeinsamer Weg.</p>
+      </div>
+      <div class="gallery-grid">
+        <figure class="gallery-large">
+          <button class="image-button" data-full="assets/street-moment-01.jpg" aria-label="Bild 1 groß anzeigen"><img src="assets/street-moment-01.jpg" alt="Zwei Freunde laufen an einem Café vorbei"></button>
+          <figcaption><span>01 / THE WALK</span><span>Einfach weitergehen.</span></figcaption>
+        </figure>
+        <figure class="gallery-small">
+          <button class="image-button" data-full="assets/street-moment-02.jpg" aria-label="Bild 2 groß anzeigen"><img src="assets/street-moment-02.jpg" alt="Nahaufnahme eines Freundes mit Rucksack vor einem Schaufenster"></button>
+          <figcaption><span>02 / THE PAUSE</span><span>Ein kurzer Blick zur Seite.</span></figcaption>
+        </figure>
+      </div>
+      <div class="gallery-foot"><span>CAPTURED IN THE CITY</span><span>NO SCRIPT. JUST LIFE. ↗</span></div>
+    </section>
+    <section class="manifesto" id="about">
+      <p class="eyebrow">03 / A SMALL MANIFESTO</p>
+      <h2>Mehr sehen.<br>Weniger planen.<br><em>Weitergehen.</em></h2>
+      <div class="manifesto-bottom"><span>STREET NOTES — VOL. 001</span><span>MADE OF EVERYDAY MOMENTS</span><a href="#home">ZURÜCK NACH OBEN ↑</a></div>
+    </section>
+  </main>
+  <footer><a class="brand" href="#home"><span class="brand-mark">S<span>.</span></span><span>STREET<br>NOTES</span></a><span>© 2026 STREET NOTES</span><span>MADE FOR THE MOMENT.</span></footer>
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="close-lightbox" aria-label="Schließen">×</button>
+    <img src="" alt="Vergrößerte Aufnahme">
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
